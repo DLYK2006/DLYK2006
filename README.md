@@ -1,6 +1,15 @@
-## Hi there 👋
+## Daren Lim
+AI/ML Engineer | Purdue University (CIT, May 2027)
 
-<!--
+Building: distributed inference systems, audio ML pipelines, HPC workflows
+
+Currently working on:
+- Project Hydra — heterogeneous C++ inference mesh (WSL2/macOS/ARM)
+- ASVspoof5 benchmark — frozen encoder evaluation on GH200/TACC Vista
+
+Skills: PyTorch · HuggingFace · XGBoost · SHAP · C++ · Python · Slurm · Apptainer
+
+📍 West Lafayette, IN  |  darenlim2006@gmail.com
 **DLYK2006/DLYK2006** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
